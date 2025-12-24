@@ -1,0 +1,268 @@
+/* Main Application Styles */
+
+.root-pane {
+    -fx-background-color: #1a1a2e;
+}
+
+/* Menu Bar */
+.menu-bar {
+    -fx-background-color: #16213e;
+    -fx-padding: 5px;
+}
+
+.menu-bar .menu {
+    -fx-background-color: transparent;
+}
+
+.menu-bar .menu .label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.menu-bar .menu:hover,
+.menu-bar .menu:showing {
+    -fx-background-color: #0f3460;
+}
+
+.context-menu {
+    -fx-background-color: #16213e;
+    -fx-padding: 5px;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item .label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.menu-item:hover,
+.menu-item:focused {
+    -fx-background-color: #0f3460;
+}
+
+/* Playlist Container */
+.playlist-container {
+    -fx-background-color: #1a1a2e;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+    -fx-padding: 5px 0;
+}
+
+/* Playlist View */
+.playlist-view {
+    -fx-background-color: #16213e;
+    -fx-background-insets: 0;
+    -fx-padding: 5px;
+}
+
+.playlist-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8px 10px;
+    -fx-background-radius: 5px;
+}
+
+.playlist-view .list-cell:filled:hover {
+    -fx-background-color: #0f3460;
+}
+
+.playlist-view .list-cell:filled:selected {
+    -fx-background-color: #0f3460;
+}
+
+.playlist-view .list-cell.playing {
+    -fx-background-color: rgba(233, 69, 96, 0.3);
+}
+
+.playlist-view .list-cell:empty {
+    -fx-background-color: transparent;
+}
+
+/* Playlist placeholder */
+.playlist-view .placeholder .label {
+    -fx-text-fill: #888888;
+    -fx-font-size: 14px;
+}
+
+/* Song cell styles */
+.song-index {
+    -fx-text-fill: #888888;
+    -fx-font-size: 12px;
+}
+
+.cell-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.cell-artist {
+    -fx-text-fill: #aaaaaa;
+    -fx-font-size: 12px;
+}
+
+.cell-duration {
+    -fx-text-fill: #888888;
+    -fx-font-size: 12px;
+}
+
+/* Player Controls */
+.player-controls {
+    -fx-background-color: #16213e;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 1 0 0 0;
+}
+
+.song-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.artist-name {
+    -fx-font-size: 13px;
+    -fx-text-fill: #aaaaaa;
+}
+
+.time-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #888888;
+    -fx-min-width: 45px;
+}
+
+/* Sliders */
+.progress-slider .track {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 5px;
+    -fx-pref-height: 6px;
+}
+
+.progress-slider .thumb {
+    -fx-background-color: #e94560;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 14px;
+    -fx-pref-height: 14px;
+}
+
+.progress-slider:hover .thumb {
+    -fx-background-color: #ff6b6b;
+}
+
+.volume-slider .track {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 3px;
+    -fx-pref-height: 4px;
+}
+
+.volume-slider .thumb {
+    -fx-background-color: #e94560;
+    -fx-background-radius: 8px;
+    -fx-pref-width: 12px;
+    -fx-pref-height: 12px;
+}
+
+.volume-icon {
+    -fx-text-fill: #aaaaaa;
+    -fx-font-size: 14px;
+}
+
+/* Control Buttons */
+.control-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 20px;
+    -fx-padding: 10px 15px;
+    -fx-cursor: hand;
+    -fx-background-radius: 50%;
+    -fx-min-width: 50px;
+    -fx-min-height: 50px;
+}
+
+.control-button:hover {
+    -fx-background-color: rgba(233, 69, 96, 0.2);
+}
+
+.control-button:pressed {
+    -fx-background-color: rgba(233, 69, 96, 0.4);
+}
+
+.play-button {
+    -fx-background-color: #e94560;
+    -fx-font-size: 24px;
+    -fx-min-width: 60px;
+    -fx-min-height: 60px;
+}
+
+.play-button:hover {
+    -fx-background-color: #ff6b6b;
+}
+
+.play-button:pressed {
+    -fx-background-color: #c73e54;
+}
+
+.small-button {
+    -fx-font-size: 16px;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-padding: 8px 12px;
+}
+
+.small-button.active {
+    -fx-text-fill: #e94560;
+}
+
+/* Scrollbar styling */
+.scroll-bar {
+    -fx-background-color: #1a1a2e;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #0f3460;
+    -fx-background-radius: 5px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #e94560;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+/* Alert/Dialog styling */
+.alert {
+    -fx-background-color: #16213e;
+}
+
+.alert .content {
+    -fx-text-fill: #e0e0e0;
+}
+
+.dialog-pane {
+    -fx-background-color: #16213e;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #0f3460;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #ffffff;
+}
+
+.dialog-pane .content.label {
+    -fx-text-fill: #e0e0e0;
+}
